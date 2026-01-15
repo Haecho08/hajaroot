@@ -1,0 +1,8 @@
+{
+  "name": "하자루트",
+  "description": "A comprehensive automation and productivity suite for Product Managers featuring routine tracking, manual management, retrospective logs, and collaboration tool simulation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
